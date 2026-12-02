@@ -7,6 +7,6 @@ My full name is just Ardian. Applied AI Engineer & Full Stack Engineer in Depok,
 - 7 open-source Go libraries at [go.trueardian.com](https://go.trueardian.com)
 - Founded and run [Waktumu](https://waktumu.com), a realtime rundown and event timer software for Indonesian, built end to end.
 - Designed smart home systems for 3 towers and 1,000+ units
-- Working natively with Claude Code, live at [trueardian.com/claude-code](https://trueardian.com/claude-code)
+- Working natively with AI, watch my AI agents work live at [trueardian.com/claude-code](https://trueardian.com/claude-code)
 
 Portfolio site: [trueardian.com](https://trueardian.com) · Email: ardian@trueardian.com
